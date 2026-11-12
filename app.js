@@ -80,6 +80,32 @@
       li.append(el('span', 'num', String(i + 1).padStart(2, '0')), el('span', null, t));
       ol.append(li);
     });
+    const bio = c.bio;
+    $('wk-bio').hidden = !bio;
+    if (bio) {
+      $('bio-initials').textContent = bio.initials;
+      $('bio-name').textContent = c.speaker;
+      $('bio-tagline').textContent = bio.tagline;
+      const roles = $('bio-roles'); roles.textContent = '';
+      bio.roles.forEach((r) => roles.append(el('span', null, r)));
+      const cols = $('bio-cols'); cols.textContent = '';
+      bio.cols.forEach((col) => {
+        const d = el('div', 'bio-col');
+        d.append(el('span', 'label', col.label), el('p', null, col.text));
+        cols.append(d);
+      });
+      const focus = $('bio-focus');
+      focus.querySelectorAll('.focus-chip').forEach((f) => f.remove());
+      bio.focus.forEach((f) => focus.append(el('span', 'focus-chip', f)));
+    }
+    const chain = c.chain || [];
+    $('wk-chain-section').hidden = !chain.length;
+    const chainList = $('wk-chain'); chainList.textContent = '';
+    chain.forEach((step, i) => {
+      const li = el('li', step.me ? 'is-me' : null);
+      li.append(el('span', 'chain-n', String(i + 1)), el('span', 'chain-role', step.role), el('span', 'chain-job', step.job));
+      chainList.append(li);
+    });
     $('wk-reflection').textContent = c.reflection;
     $('wk-connection').textContent = c.connection;
     $('wk-question').textContent = c.question;

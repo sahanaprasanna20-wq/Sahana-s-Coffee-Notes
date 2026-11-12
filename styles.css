@@ -154,6 +154,28 @@ html.bean-cursor, html.bean-cursor * { cursor: none !important; }
 .week-banner .label { margin-bottom: 14px; }
 .week-title { margin: 0 0 14px; font-family: Fraunces, serif; font-weight: 700; font-size: clamp(36px, 5vw, 60px); line-height: 1.05; color: var(--oxblood); letter-spacing: -.02em; text-wrap: balance; }
 .week-speaker { margin: 0; font-size: 17px; font-weight: 600; }
+.speaker-bio { margin: 0 0 40px; padding: clamp(22px, 3.5vw, 36px); display: flex; flex-wrap: wrap; gap: 28px; background: var(--card); border: 1.5px solid var(--ink); border-radius: 24px; box-shadow: var(--shadow); }
+.bio-intro { flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.bio-initials { width: 96px; height: 96px; border-radius: 50%; background: var(--sage); border: 1.5px solid var(--ink); box-shadow: 4px 4px 0 var(--oxblood); display: flex; align-items: center; justify-content: center; font-family: Fraunces, serif; font-weight: 700; font-size: 34px; color: var(--ink); }
+.bio-name { margin: 0; font-family: Fraunces, serif; font-weight: 700; font-size: 32px; line-height: 1.1; color: var(--oxblood); }
+.bio-tagline { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.5; color: var(--muted); }
+.bio-roles { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.bio-roles span { padding: 6px 14px; border-radius: 999px; background: var(--bar); border: 1px solid var(--border); font-size: 14px; font-weight: 700; }
+.bio-cols { flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.bio-cols-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px 24px; }
+.bio-col { display: flex; flex-direction: column; gap: 6px; padding-top: 12px; border-top: 1px dashed var(--border); }
+.bio-col p { margin: 0; font-size: 16px; line-height: 1.55; }
+.bio-focus { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px dashed var(--border); }
+.bio-focus .label { margin-right: 4px; }
+.bio-focus .focus-chip { padding: 6px 14px; border-radius: 999px; background: var(--oxblood); color: var(--card); font-size: 14px; font-weight: 700; }
+
+.chain { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; }
+.chain li { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: var(--card); color: var(--ink); border: 1.5px solid var(--ink); border-radius: 18px; box-shadow: 4px 4px 0 var(--border); }
+.chain li.is-me { background: var(--oxblood); color: var(--card); }
+.chain-n { font-family: Gaegu, cursive; font-weight: 700; font-size: 24px; line-height: 1; }
+.chain-role { font-weight: 800; line-height: 1.25; }
+.chain-job { font-size: 14px; line-height: 1.4; }
+
 .week-body { display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-start; padding-bottom: 32px; }
 .week-main { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 40px; }
 .h3 { margin: 0 0 18px; font-family: Fraunces, serif; font-weight: 700; font-size: 30px; color: var(--oxblood); }
