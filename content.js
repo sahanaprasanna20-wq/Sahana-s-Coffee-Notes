@@ -4,7 +4,58 @@
 // Leave quiz: [] to show "Still brewing…". A quiz is 5 questions shaped like:
 //   { q: 'Question?', options: ['A', 'B', 'C', 'D'], answer: 0, why: 'Short explanation.' }
 window.COFFEE_CONTENT = {
-  1: { quiz: [] },
+  1: {
+    date: '9 October 2026',
+    speaker: 'Yibo, Nirvan & Rishabh',
+    role: 'LaunchLab',
+    title: 'Vibe Coding: Claude Design, Claude Code, GitHub and Vercel',
+    bio: {
+      label: 'MEET THE GUEST SPEAKERS',
+      initials: 'LL',
+      photo: {
+        src: 'assets/week1-launchlab.jpg',
+        alt: 'Yibo, Nirvan and Rishabh presenting the LaunchLab session at the front of the ESSEC lecture room',
+        caption: 'Yibo, Nirvan and Rishabh presenting LaunchLab to our class',
+      },
+      tagline: 'Three young builders teaching us to go from idea to live website in one session',
+      roles: ['Yibo', 'Nirvan', 'Rishabh'],
+      cols: [
+        { label: 'Part 1 · Design and build', text: 'Design the front end in Claude Design, prompt it properly, then hand it off to Claude Code to build the real site.' },
+        { label: 'Part 2 · Store and ship', text: 'Put the code on GitHub, connect the repo to Vercel, and every push updates the live site.' },
+        { label: 'Part 3 · Give it a memory', text: 'Why a plain site forgets every visitor, how logging in works, and how Supabase adds users and a database.' },
+        { label: 'Examples they showed', text: 'What you can build this way: Snapiq, a screenshot Chrome extension for students, and Doq.world, a competition finder for high school students.' },
+      ],
+      focus: ['Claude Design', 'Claude Code', 'GitHub', 'Vercel', 'Supabase'],
+    },
+    chainTitle: 'From idea to live site',
+    chain: [
+      { role: 'Design', job: 'Describe the look in Claude Design, no code' },
+      { role: 'Hand off', job: 'Share → Handoff to Claude Code' },
+      { role: 'Build', job: 'Claude Code writes, runs and debugs the files' },
+      { role: 'Push', job: 'Commit and push the code to GitHub' },
+      { role: 'Deploy', job: 'Vercel turns the repo into a live link' },
+    ],
+    takeaways: [
+      'Design the front end first. Claude Design builds the visual shell of a site from a description, without writing any code.',
+      'A vague prompt gets a vague site. A strong prompt gives a role, a goal, a target audience, the pages you need, the design style, the output you want and the key features.',
+      'Hand off, don’t rebuild. Share → Handoff to Claude Code sends the finished design straight into Claude Code, which reads the whole project, runs commands and fixes its own errors.',
+      'GitHub stores, shares and lets a team collaborate. A commit saves a snapshot on your computer, a push sends it to GitHub, and a pull request lets teammates review changes before they are merged.',
+      'GitHub holds the code but is not a website yet. Vercel connects to the repo once, rebuilds the live site on every push, and gives every pull request its own preview link.',
+      'Three files to remember: index.html for the words and structure, styles.css for the look, and script.js for what happens when someone clicks.',
+      'A plain site forgets everyone and only knows its own files. Logging in is just an API call, and Supabase adds sign-ups, logins and a database.',
+    ],
+    reflection: 'This was the most hands-on session so far. In one session, three young builders took us from describing a website in plain English to having it live on the internet. Their point about prompting stuck with me most: when the result is bad, it is often the prompt and not the model. The structured prompt they showed reads a lot like a creative brief, with a role, a goal, an audience and the deliverables, which made the whole thing feel familiar as a marketer. I also liked that they were honest about the limits. A site built this way looks finished but forgets everyone the moment they close the tab, and real products need a backend for that.',
+    connection: 'This website is my homework from this session. I designed it in Claude Design, handed it off to Claude Code, and it now lives on GitHub, following the same design, build and push steps they showed us. At Cycle Pure Agarbatti I kept our Shopify storefront updated, and Shopify quietly handled the hosting, logins and checkout. This session showed me what sits underneath a platform like that.',
+    question: 'If anyone can ship a working website in an afternoon, what makes one brand’s site stand out: the idea, the prompt, or the taste behind the design?',
+    quote: '“From now on, you never upload anything again.” On connecting GitHub to Vercel, so every push updates the live site.',
+    quiz: [
+      { q: 'In Claude Design, which option sends your finished design to Claude Code?', options: ['Export as PDF', 'Send to Canva', 'Handoff to Claude Code', 'Duplicate as template'], answer: 2, why: 'It sits in the Share menu and is the bridge that turns your design into a real, working site.' },
+      { q: 'What does a commit do?', options: ['Publishes the site to a public link', 'Saves a snapshot of your changes on your computer', 'Asks teammates to review your code', 'Copies someone else’s repo to your account'], answer: 1, why: 'A commit saves locally, not on GitHub. You need a push to send it up.' },
+      { q: 'What is the difference between GitHub and Vercel?', options: ['They do the same thing', 'GitHub hosts the live site, Vercel stores the code', 'GitHub stores the code, Vercel builds it and hosts it at a public link', 'Vercel is only for pull requests'], answer: 2, why: 'GitHub keeps every file and version. Vercel reads the repo and turns it into a website that updates on every push.' },
+      { q: 'Which file do you open to make your main button orange?', options: ['index.html', 'styles.css', 'script.js', 'README.md'], answer: 1, why: 'styles.css holds the look: colours, fonts, spacing and how it changes on a phone.' },
+      { q: 'Your Wordle clone forgets every player when they close the tab. What did the speakers suggest?', options: ['Add more pages', 'Use a bigger font', 'Add a backend like Supabase for logins and a database', 'Push to GitHub more often'], answer: 2, why: 'A plain site only knows its own files. Supabase adds sign-ups, logins and a database to remember users.' },
+    ],
+  },
 
   2: {
     date: '30 October 2026',

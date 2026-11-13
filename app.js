@@ -83,6 +83,8 @@
     const bio = c.bio;
     $('wk-bio').hidden = !bio;
     if (bio) {
+      $('bio-label').textContent = bio.label || 'MEET THE GUEST SPEAKER';
+      $('wk-bio').setAttribute('aria-label', bio.label ? bio.label.charAt(0) + bio.label.slice(1).toLowerCase() : 'Meet the guest speaker');
       $('bio-photo').hidden = !bio.photo;
       if (bio.photo) {
         $('bio-photo-img').src = bio.photo.src;
@@ -106,6 +108,7 @@
     }
     const chain = c.chain || [];
     $('wk-chain-section').hidden = !chain.length;
+    $('wk-chain-title').textContent = c.chainTitle || 'The handoff chain';
     const chainList = $('wk-chain'); chainList.textContent = '';
     chain.forEach((step, i) => {
       const li = el('li', step.me ? 'is-me' : null);
