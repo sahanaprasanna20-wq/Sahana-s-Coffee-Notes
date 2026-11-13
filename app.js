@@ -83,6 +83,12 @@
     const bio = c.bio;
     $('wk-bio').hidden = !bio;
     if (bio) {
+      $('bio-photo').hidden = !bio.photo;
+      if (bio.photo) {
+        $('bio-photo-img').src = bio.photo.src;
+        $('bio-photo-img').alt = bio.photo.alt;
+        $('bio-photo-caption').textContent = bio.photo.caption;
+      }
       $('bio-initials').textContent = bio.initials;
       $('bio-name').textContent = c.speaker;
       $('bio-tagline').textContent = bio.tagline;

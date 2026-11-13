@@ -13,6 +13,11 @@ window.COFFEE_CONTENT = {
     title: 'Building an AI Marketing Team',
     bio: {
       initials: 'NG',
+      photo: {
+        src: 'assets/week2-class.jpg',
+        alt: 'Nick Goh taking a selfie with the Digital Platforms class in the lecture room',
+        caption: 'Nick Goh with our Digital Platforms class',
+      },
       tagline: 'Marketing strategist · Business leader · AI practitioner & educator',
       roles: ['CEO, INSPIRO Consulting', 'CMO, Yellow Pages Singapore', 'Marketing Lead, YP Academy'],
       cols: [
