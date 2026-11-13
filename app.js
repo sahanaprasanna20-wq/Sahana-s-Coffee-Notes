@@ -12,7 +12,7 @@
     takeaways: ['[Key takeaway 1]', '[Key takeaway 2]', '[Key takeaway 3]'],
     reflection: '[My reflection: what I thought about the lecture, what surprised me, and what I would challenge.]',
     connection: '[How it connects to my experience]',
-    question: "[One question I'm still thinking about]", quote: '[A line from the speaker]', quiz: [],
+    question: "[One question I'm still thinking about]", quiz: [],
   };
   // Sample questions to preview the quiz engine: open the site with ?quizdemo
   const DEMO_QUIZ = [
@@ -118,7 +118,6 @@
     $('wk-reflection').textContent = c.reflection;
     $('wk-connection').textContent = c.connection;
     $('wk-question').textContent = c.question;
-    $('wk-quote').textContent = c.quote;
     $('wk-quiz-n').textContent = n;
     quiz = { qs: QUIZ_DEMO ? DEMO_QUIZ : (c.quiz || []), qi: 0, picked: null, score: 0, done: false };
     renderQuiz();

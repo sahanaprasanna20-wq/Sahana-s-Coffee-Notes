@@ -190,8 +190,6 @@ html.bean-cursor, html.bean-cursor * { cursor: none !important; }
 .week-side { flex: 1 1 280px; max-width: 420px; display: flex; flex-direction: column; gap: 22px; padding: 26px; background: var(--card); border: 1.5px solid var(--ink); border-radius: 20px; box-shadow: var(--shadow); }
 .side-label { margin-bottom: 8px; }
 .side-text { margin: 0; font-size: 17px; line-height: 1.55; }
-.side-quote { border-top: 1px dashed var(--border); padding-top: 20px; }
-.quote { margin: 0; font-family: Fraunces, serif; font-style: italic; font-weight: 500; font-size: 21px; line-height: 1.4; color: var(--tiramisu); }
 
 /* ---------- quiz ---------- */
 .section-quiz { padding: 40px 0; }

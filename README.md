@@ -23,7 +23,6 @@ Open `content.js` and fill in that week's entry. Any field you leave out keeps i
   reflection: '…',
   connection: '…',
   question: '…',
-  quote: '…',
   quiz: [
     { q: 'Question?', options: ['A', 'B', 'C', 'D'], answer: 0, why: 'Short explanation.' },
     // 5 questions in total
