@@ -47,10 +47,66 @@
     if (!opts.noScroll) {
       const nav = $('cup-nav');
       const top = nav.getBoundingClientRect().top + window.scrollY - 12;
-      if (window.scrollY > top) window.scrollTo({ top, behavior: reduceMotion ? 'auto' : 'smooth' });
+      if (window.scrollY > top) window.scrollTo({ top, behavior: reduceMotion || opts.instantScroll ? 'auto' : 'smooth' });
     }
   }
-  document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => setTab(+b.dataset.tab)));
+
+  // ---------- brewing transition: beans fall into a cup before a week opens ----------
+  const brew = $('brew'), brewBeans = $('brew-beans');
+  let brewing = null;
+  function go(i) {
+    if (i === 0 || i === tab || reduceMotion) { if (brewing) brewing.finish(); setTab(i); return; }
+    if (brewing) brewing.finish();
+    const w = WEEKS[i - 1];
+    $('brew-week').textContent = `WEEK ${i} · ${w.drink.toUpperCase()}`;
+    $('brew-text').textContent = `Brewing your ${w.drink}…`;
+    const cupSrc = document.querySelector(`.cup-tab[data-tab="${i}"] img`).src;
+    $('brew-cup-empty').src = cupSrc;
+    $('brew-fill').src = cupSrc;
+    brew.hidden = false;
+    brewBeans.textContent = '';
+
+    let swapped = false;
+    const swap = () => { if (!swapped) { swapped = true; setTab(i, { instantScroll: true }); } };
+    const anims = [brew.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, fill: 'forwards' })];
+    anims[0].finished.then(swap, () => {});
+
+    const cup = $('brew-cup').getBoundingClientRect();
+    const mx = cup.left + cup.width / 2, my = cup.top + cup.height * 0.14;
+    for (let k = 0; k < 22; k++) {
+      const b = el('span', 'brew-bean' + (k % 3 === 0 ? ' is-dark' : ''));
+      brewBeans.append(b);
+      const sx = Math.random() * window.innerWidth, sy = -40 - Math.random() * 80;
+      const ex = mx + (Math.random() - 0.5) * cup.width * 0.5;
+      const r0 = Math.random() * 360, r1 = r0 + (Math.random() < 0.5 ? -1 : 1) * (180 + Math.random() * 240);
+      anims.push(b.animate([
+        { transform: `translate(${sx}px, ${sy}px) rotate(${r0}deg)`, opacity: 1 },
+        { transform: `translate(${ex}px, ${my}px) rotate(${r1}deg)`, opacity: 1, offset: 0.9 },
+        { transform: `translate(${ex}px, ${my + 22}px) rotate(${r1}deg) scale(.6)`, opacity: 0 },
+      ], { duration: 650 + Math.random() * 200, delay: 150 + k * 40 + Math.random() * 60, easing: 'cubic-bezier(.45, 0, .9, .6)', fill: 'both' }));
+    }
+    anims.push($('brew-fill').animate(
+      [{ clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0 0 0 0)' }],
+      { duration: 1150, delay: 750, easing: 'cubic-bezier(.4, .2, .5, 1)', fill: 'both' }));
+    const fadeOut = brew.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 350, delay: 2050, fill: 'forwards' });
+    anims.push(fadeOut);
+
+    const state = {
+      finish() {
+        if (brewing !== state) return;
+        brewing = null;
+        swap();
+        anims.forEach((a) => a.cancel());
+        brew.hidden = true;
+        brewBeans.textContent = '';
+      },
+    };
+    brewing = state;
+    fadeOut.finished.then(() => state.finish(), () => {});
+  }
+  brew.addEventListener('click', () => brewing && brewing.finish());
+  window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && brewing) brewing.finish(); });
+  document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => go(+b.dataset.tab)));
 
   // ---------- menu cards ----------
   const grid = $('menu-grid'), nextCard = grid.querySelector('.menu-card-next');
@@ -63,7 +119,7 @@
     top.append(el('span', 'label', 'WEEK ' + w.n));
     const dot = el('span', 'menu-dot'); dot.style.background = w.dot; top.append(dot);
     b.append(top, el('span', 'menu-drink', w.drink), el('span', 'menu-speaker', c.speaker), el('span', 'menu-title', c.title), el('span', 'menu-cta', 'Read reflection & play →'));
-    b.addEventListener('click', () => setTab(w.n));
+    b.addEventListener('click', () => go(w.n));
     grid.insertBefore(b, nextCard);
   });
 
