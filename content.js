@@ -109,6 +109,47 @@ window.COFFEE_CONTENT = {
     ],
   },
 
-  3: { quiz: [] },
+  3: {
+    date: '13 November 2026',
+    speaker: 'Cindy Leong',
+    role: 'Media Specialist',
+    title: 'LinkedIn, B2B Marketing and AI Discoverability',
+    bio: {
+      initials: 'CL',
+      tagline: 'Media Specialist · Singapore',
+      roles: ['Media Specialist', 'Procreate Expert'],
+      cols: [
+        { label: 'Career experience', text: 'Experience in advertising, with expertise spanning agency development as well as traditional and digital media sales.' },
+        { label: 'Leadership', text: 'More than 15 years in people management, with a passion for building business strategies, fostering strong relationships and developing talent.' },
+      ],
+      focus: ['Agency Development', 'Media Sales', 'People Management'],
+    },
+    chainTitle: 'How AI is changing brand discovery',
+    chain: [
+      { role: 'Ask AI', job: 'Buyers ask an AI assistant instead of searching' },
+      { role: 'AI synthesises', job: 'It pulls together sources it understands and trusts' },
+      { role: 'Recommendation', job: 'It names the brands it can reference with confidence' },
+    ],
+    takeaways: [
+      'LinkedIn is more than a recruitment platform. It connects four professional activities, Hire, Market, Learn and Sell, and gives brands access to professionals, decision-makers and business opportunities.',
+      'The 95:5 rule: only around 5% of potential buyers are in-market at any time. B2B brands need to build awareness, familiarity and trust long before the other 95% are ready to buy.',
+      'Discovery is shifting from search → website → decision to ask AI → AI synthesises → recommendation. The new goal is to be easy for AI to find, understand and reference.',
+      'SEO aims for visibility in search results. Generative Engine Optimization (GEO) aims to make content clear enough for AI systems to understand and cite.',
+      'Content that is easy to cite uses clear headings, lists and steps, answers specific questions directly, names companies, products and people precisely, and backs claims with evidence and first-hand experience.',
+      'Authority comes from people. Company pages give the official facts, while employees and leaders add expertise and perspective, so brands should encourage useful contributions rather than generic reposts.',
+      'Ad formats each have a job: Video and Single Image for stories, Carousel for several points, Event Ads for registrations, Sponsored Messaging and Connected TV for reach. The speaker’s top pick was Thought Leader Ads, which amplify posts from individuals.',
+      'Measure business outcomes, not just impressions and likes. Brands used to compete to be found; now they compete to be understood, trusted and recommended.',
+    ],
+    reflection: 'The idea that changed how I think about marketing is the move from being found to being understood. I have always thought of discovery as search: rank well, get the click, convert on the website. If buyers now ask an AI and accept its summary, the website may never be visited, and what matters is whether the AI trusts your brand enough to mention it. The 95:5 rule also reframed B2B for me. Most of the audience is not buying today, so the job is to stay familiar and credible until they are. I appreciated that the session was careful with its own claims too: the findings about what AI cites came from a sample, not a guaranteed formula.',
+    connection: 'At Cycle Pure Agarbatti I worked on product listings and our Shopify storefront, and we mostly thought about search keywords and visuals. This session made me see that clear product names, specific descriptions and real details are also what helps an AI assistant recommend a product. It is the same reason I built this site with clear headings and named tools: content that is structured for people is easier for AI to understand too.',
+    question: 'If AI recommends the brands it already trusts, how does a small or new brand, without many employees posting on LinkedIn, earn that trust in the first place?',
+    quiz: [
+      { q: 'What does the 95:5 rule say about B2B buyers?', options: ['95% of buyers respond to ads', 'Only around 5% are in-market at any given time', '5% of brands win 95% of deals', 'Buyers decide within 5 days'], answer: 1, why: 'Most buyers are not ready to purchase today, so brands need to build familiarity and trust before they are.' },
+      { q: 'Which four activities does LinkedIn connect?', options: ['Post, Like, Share, Follow', 'Search, Click, Buy, Review', 'Hire, Market, Learn and Sell', 'Network, Chat, Apply, Earn'], answer: 2, why: 'LinkedIn is more than recruitment: it links hiring, marketing, learning and selling.' },
+      { q: 'What is the goal of Generative Engine Optimization (GEO)?', options: ['Ranking first on Google', 'Making content easy for AI systems to understand and reference', 'Generating content automatically with AI', 'Lowering the cost of ads'], answer: 1, why: 'SEO chases search rankings. GEO aims to make your content a credible source an AI may cite.' },
+      { q: 'Which piece of content is the easiest for an AI to understand and cite?', options: ['A vague title and one long paragraph', 'A video with no captions', 'Clear headings, named products and real data', 'A generic repost with lots of likes'], answer: 2, why: 'Structure, precise names and evidence make content easier to understand and reference.' },
+      { q: 'Which ad format was the speaker’s top recommendation?', options: ['Carousel Ads', 'Thought Leader Ads', 'Connected TV', 'Event Ads'], answer: 1, why: 'Thought Leader Ads amplify eligible posts from individuals, building on the idea that authority comes from people.' },
+    ],
+  },
   4: { quiz: [] },
 };
