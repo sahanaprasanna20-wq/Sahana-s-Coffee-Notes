@@ -116,6 +116,7 @@ window.COFFEE_CONTENT = {
     title: 'LinkedIn, B2B Marketing and AI Discoverability',
     bio: {
       initials: 'CL',
+      avatar: 'assets/cindy-leong.jpg',
       tagline: 'Media Specialist · Singapore',
       roles: ['Media Specialist', 'Procreate Expert'],
       cols: [

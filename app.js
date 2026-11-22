@@ -147,7 +147,16 @@
         $('bio-photo-img').alt = bio.photo.alt;
         $('bio-photo-caption').textContent = bio.photo.caption;
       }
-      $('bio-initials').textContent = bio.initials;
+      const avatar = $('bio-initials');
+      avatar.textContent = '';
+      avatar.classList.toggle('has-photo', !!bio.avatar);
+      if (bio.avatar) {
+        const img = el('img');
+        img.src = bio.avatar; img.alt = '';
+        avatar.append(img);
+      } else {
+        avatar.textContent = bio.initials;
+      }
       $('bio-name').textContent = c.speaker;
       $('bio-tagline').textContent = bio.tagline;
       const roles = $('bio-roles'); roles.textContent = '';

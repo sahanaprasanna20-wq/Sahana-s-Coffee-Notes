@@ -30,7 +30,7 @@ Open `content.js` and fill in that week's entry. Any field you leave out keeps i
 },
 ```
 
-Two optional extras show only when present: `bio` (a "Meet the guest speaker" card) and `chain` (a numbered step diagram). Week 2 in `content.js` shows both.
+Two optional extras show only when present: `bio` (a "Meet the guest speaker" card, with an optional `avatar` portrait or wide `photo`) and `chain` (a numbered step diagram). Week 2 in `content.js` shows both.
 
 While a week's `quiz` is empty, its tab shows "Still brewing…". To preview the quiz engine with sample questions, add `?quizdemo` to the URL.
 
