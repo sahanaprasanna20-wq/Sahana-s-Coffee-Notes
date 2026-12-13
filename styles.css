@@ -260,3 +260,4 @@ html.bean-cursor, html.bean-cursor * { cursor: none !important; }
 .music-btn.is-playing .music-eq span:nth-child(3) { animation-delay: -.6s; }
 @keyframes eq { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
 @media (max-width: 700px) { .footer-inner { padding-bottom: 88px; } }
+.music-credit { flex-basis: 100%; font-size: 13px; }
