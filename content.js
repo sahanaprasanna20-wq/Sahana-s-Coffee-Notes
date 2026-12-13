@@ -12,14 +12,22 @@ window.COFFEE_CONTENT = {
     bio: {
       label: 'MEET THE GUEST SPEAKERS',
       initials: 'LL',
+      people: [
+        { name: 'Yibo Yang', avatar: 'assets/yibo-yang.jpg' },
+        { name: 'Nirvan Anand', initials: 'NA' },
+        { name: 'Rishabh Modi', avatar: 'assets/rishabh-modi.jpg' },
+      ],
       photo: {
         src: 'assets/week1-launchlab.jpg',
         alt: 'Yibo, Nirvan and Rishabh presenting the LaunchLab session at the front of the ESSEC lecture room',
         caption: 'Yibo, Nirvan and Rishabh presenting LaunchLab to our class',
       },
-      tagline: 'Three young builders teaching us to go from idea to live website in one session',
-      roles: ['Yibo', 'Nirvan', 'Rishabh'],
+      tagline: 'Singapore American School students teaching us to go from idea to live website in one session',
+      roles: ['Singapore American School'],
       cols: [
+        { label: 'Yibo Yang', text: 'Sophomore at Singapore American School and philanthropist who has raised 5.6k+ SGD. Building OpenSkills, an applied AI education non-profit, with ForAnother.' },
+        { label: 'Nirvan Anand', text: 'Student at Singapore American School who recently earned the Investment Foundations Certificate from the CFA Institute.' },
+        { label: 'Rishabh Modi', text: 'Grade 12 student at Singapore American School and Founding President of Project Wish, interested in entrepreneurship, sustainability and AI.' },
         { label: 'Part 1 · Design and build', text: 'Design the front end in Claude Design, prompt it properly, then hand it off to Claude Code to build the real site.' },
         { label: 'Part 2 · Store and ship', text: 'Put the code on GitHub, connect the repo to Vercel, and every push updates the live site.' },
         { label: 'Part 3 · Give it a memory', text: 'Why a plain site forgets every visitor, how logging in works, and how Supabase adds users and a database.' },
@@ -44,7 +52,7 @@ window.COFFEE_CONTENT = {
       'Three files to remember: index.html for the words and structure, styles.css for the look, and script.js for what happens when someone clicks.',
       'A plain site forgets everyone and only knows its own files. Logging in is just an API call, and Supabase adds sign-ups, logins and a database.',
     ],
-    reflection: 'This was the most hands-on session so far. In one session, three young builders took us from describing a website in plain English to having it live on the internet. Their point about prompting stuck with me most: when the result is bad, it is often the prompt and not the model. The structured prompt they showed reads a lot like a creative brief, with a role, a goal, an audience and the deliverables, which made the whole thing feel familiar as a marketer. I also liked that they were honest about the limits. A site built this way looks finished but forgets everyone the moment they close the tab, and real products need a backend for that.',
+    reflection: 'This was the most hands-on session so far. In one session, three Singapore American School students took us from describing a website in plain English to having it live on the internet. Their point about prompting stuck with me most: when the result is bad, it is often the prompt and not the model. The structured prompt they showed reads a lot like a creative brief, with a role, a goal, an audience and the deliverables, which made the whole thing feel familiar as a marketer. I also liked that they were honest about the limits. A site built this way looks finished but forgets everyone the moment they close the tab, and real products need a backend for that.',
     connection: 'This website is my homework from this session. I designed it in Claude Design, handed it off to Claude Code, and it now lives on GitHub, following the same design, build and push steps they showed us. At Cycle Pure Agarbatti I kept our Shopify storefront updated, and Shopify quietly handled the hosting, logins and checkout. This session showed me what sits underneath a platform like that.',
     question: 'If anyone can ship a working website in an afternoon, what makes one brand’s site stand out: the idea, the prompt, or the taste behind the design?',
     quiz: [
@@ -63,6 +71,7 @@ window.COFFEE_CONTENT = {
     title: 'Building an AI Marketing Team',
     bio: {
       initials: 'NG',
+      avatar: 'assets/nick-goh.jpg',
       photo: {
         src: 'assets/week2-class.jpg',
         alt: 'Nick Goh taking a selfie with the Digital Platforms class in the lecture room',
@@ -159,6 +168,11 @@ window.COFFEE_CONTENT = {
     title: 'AI, Differentiation and the Future of Discovery',
     bio: {
       initials: 'VN',
+      photo: {
+        src: 'assets/week4-class.jpg',
+        alt: 'Vitaliy Nechaev taking a selfie with the Digital Platforms class in the lecture room',
+        caption: 'Vitaliy Nechaev with our Digital Platforms class',
+      },
       avatar: 'assets/vitaliy-nechaev.jpg',
       tagline: 'Head of ASEAN at Cape · Ex-founder · Singapore based',
       roles: ['Head of ASEAN, Cape.io', 'Ex-founder'],

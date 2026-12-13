@@ -156,10 +156,14 @@
       if (bio.people) {
         bio.people.forEach((person) => {
           const fig = el('span', 'bio-person');
-          const face = el('span', 'bio-face');
-          const img = el('img');
-          img.src = person.avatar; img.alt = '';
-          face.append(img);
+          const face = el('span', 'bio-face' + (person.avatar ? '' : ' is-initials'));
+          if (person.avatar) {
+            const img = el('img');
+            img.src = person.avatar; img.alt = '';
+            face.append(img);
+          } else {
+            face.textContent = person.initials;
+          }
           fig.append(face, el('span', 'bio-person-name', person.name));
           avatar.append(fig);
         });
