@@ -248,3 +248,14 @@ html.bean-cursor, html.bean-cursor * { cursor: none !important; }
 .brew-bean { position: absolute; left: 0; top: 0; width: 18px; height: 24px; margin: -12px 0 0 -9px; border-radius: 50%; background: #7A4E35; }
 .brew-bean.is-dark { background: var(--tiramisu); }
 .brew-bean::after { content: ''; position: absolute; left: 6px; top: 2px; width: 8px; height: 20px; border-radius: 50%; border-left: 2px solid #3E2418; }
+
+/* ---------- café music button ---------- */
+.music-btn { position: fixed; right: 16px; bottom: 16px; z-index: 300; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px 0 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--oxblood); color: var(--card); box-shadow: 4px 4px 0 var(--tiramisu); font-family: Nunito, sans-serif; font-weight: 800; font-size: 14px; cursor: pointer; }
+.music-btn:hover { background: var(--tiramisu); }
+.music-eq { display: inline-flex; align-items: flex-end; gap: 3px; height: 16px; }
+.music-eq span { width: 3px; height: 100%; border-radius: 2px; background: var(--card); transform-origin: bottom; transform: scaleY(.35); }
+.music-btn.is-playing .music-eq span { animation: eq .9s ease-in-out infinite; }
+.music-btn.is-playing .music-eq span:nth-child(2) { animation-delay: -.3s; }
+.music-btn.is-playing .music-eq span:nth-child(3) { animation-delay: -.6s; }
+@keyframes eq { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+@media (max-width: 700px) { .footer-inner { padding-bottom: 88px; } }
