@@ -151,7 +151,18 @@
       const avatar = $('bio-initials');
       avatar.textContent = '';
       avatar.classList.toggle('has-photo', !!bio.avatar);
-      if (bio.avatar) {
+      avatar.classList.toggle('has-people', !!bio.people);
+      if (bio.people) {
+        bio.people.forEach((person) => {
+          const fig = el('span', 'bio-person');
+          const face = el('span', 'bio-face');
+          const img = el('img');
+          img.src = person.avatar; img.alt = '';
+          face.append(img);
+          fig.append(face, el('span', 'bio-person-name', person.name));
+          avatar.append(fig);
+        });
+      } else if (bio.avatar) {
         const img = el('img');
         img.src = bio.avatar; img.alt = '';
         avatar.append(img);

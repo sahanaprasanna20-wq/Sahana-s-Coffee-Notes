@@ -187,8 +187,24 @@ window.COFFEE_CONTENT = {
 
   5: {
     date: '4 December 2026',
-    role: 'M&C Saatchi',
+    speaker: 'Shiva Grover & Melissa Yik',
+    role: 'M&C Saatchi Performance',
     title: 'Fragmented Search and Creative Effectiveness',
+    bio: {
+      label: 'MEET THE GUEST SPEAKERS',
+      initials: 'M&C',
+      people: [
+        { name: 'Shiva Grover', avatar: 'assets/shiva-grover.jpg' },
+        { name: 'Melissa Yik', avatar: 'assets/melissa-yik.jpg' },
+      ],
+      tagline: 'M&C Saatchi Performance · Singapore',
+      roles: ['Associate Director, Strategy, Global', 'Country Director'],
+      cols: [
+        { label: 'Shiva Grover', text: 'Associate Director, Strategy, Global at M&C Saatchi Performance, based in Singapore. Studied at the National University of Singapore.' },
+        { label: 'Melissa Yik', text: 'Country Director at M&C Saatchi Performance. One of the first agency joiners in M&C Saatchi Performance APAC, she played a key role in setting up operations and winning important mandates in the region. Based in Singapore, she manages a mix of brand and performance-focused clients. Studied at Singapore Management University.' },
+      ],
+      focus: ['Global Strategy', 'Brand & Performance Marketing'],
+    },
     chainTitle: 'Where people search now',
     chain: [
       { role: 'TikTok', job: 'Demos, inspiration and reviews' },
