@@ -6,6 +6,7 @@
     { n: 2, drink: 'Flat White', tint: '#EDE6DA', dot: '#D9C7A6' },
     { n: 3, drink: 'Berry Matcha', tint: '#DFE3CF', dot: '#A7B48A' },
     { n: 4, drink: 'Mochaccino', tint: '#EADBD5', dot: '#3B2420' },
+    { n: 5, drink: 'Matcha Latte', tint: '#E4E9D6', dot: '#B5C48F' },
   ];
   const DEFAULTS = {
     speaker: '[Speaker name]', title: '[Lecture title]', date: '[Lecture date]', role: '[Role · Company]',
@@ -388,6 +389,6 @@
   }
 
   // ---------- init ----------
-  const m = /^#week-([1-4])$/.exec(location.hash);
+  const m = /^#week-([1-5])$/.exec(location.hash);
   setTab(m ? +m[1] : 0, { noScroll: true, noHash: true });
 })();

@@ -34,7 +34,7 @@ Two optional extras show only when present: `bio` (a "Meet the guest speaker" ca
 
 While a week's `quiz` is empty, its tab shows "Still brewing…". To preview the quiz engine with sample questions, add `?quizdemo` to the URL.
 
-Each week can be linked directly with `#week-1` to `#week-4`.
+Each week can be linked directly with `#week-1` to `#week-5`.
 
 ## Run locally
 
