@@ -154,7 +154,7 @@ window.COFFEE_CONTENT = {
   },
   4: {
     date: '4 December 2026',
-    role: 'Cape.ai',
+    role: 'Cape.io',
     title: 'AI, Differentiation and the Future of Discovery',
     chainTitle: 'How search is evolving',
     chain: [
