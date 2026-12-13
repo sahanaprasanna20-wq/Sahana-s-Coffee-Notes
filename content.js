@@ -154,8 +154,22 @@ window.COFFEE_CONTENT = {
   },
   4: {
     date: '4 December 2026',
-    role: 'Cape.io',
+    speaker: 'Vitaliy Nechaev',
+    role: 'Head of ASEAN, Cape.io',
     title: 'AI, Differentiation and the Future of Discovery',
+    bio: {
+      initials: 'VN',
+      avatar: 'assets/vitaliy-nechaev.jpg',
+      tagline: 'Head of ASEAN at Cape · Ex-founder · Singapore based',
+      roles: ['Head of ASEAN, Cape.io', 'Ex-founder'],
+      cols: [
+        { label: 'Cape.io', text: 'Cape.io (formerly Peach) builds intelligent campaign automation.' },
+        { label: 'Career experience', text: 'Won 100+ pitches and worked with the largest brands and agencies in ASEAN and the Middle East.' },
+        { label: 'Founder story', text: 'Sold his company to Entropia, now part of Accenture Song.' },
+        { label: 'Education', text: 'Munich Business School.' },
+      ],
+      focus: ['Campaign Automation', 'AI in Marketing', 'ASEAN Markets'],
+    },
     chainTitle: 'How search is evolving',
     chain: [
       { role: 'Returns links', job: 'The classic results page' },
